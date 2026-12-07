@@ -1,8 +1,4 @@
-pillow>=10.0
-rapidfuzz>=3.0
-pymupdf>=1.24
-python-docx>=1.1
-jiwer >= 4.0
-ultralytics >= 8.4.2
-transformers
-torch
+torch==2.11.0
+transformers==5.20.2
+accelerate
+pillow==13.0.0
