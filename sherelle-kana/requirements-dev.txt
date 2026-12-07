@@ -1,8 +1,5 @@
 
 jiwer==4.0.0
-pymupdf==2.2
-python-docx==1.2.0
-rapidfuzz==3.14.7
 matplotlib==3.11.2
 pandas
 ultralytics

@@ -40,7 +40,7 @@ def load_model() -> object:
         return {"processor": processor, "model": model}
     """
     model = Qwen3VLForConditionalGeneration.from_pretrained(
-        "Qwen/Qwen3-VL-2B-Instruct", 
+        MODEL_ID  , 
         dtype=torch.float16, 
         device_map="cuda:0",
         attn_implementation="sdpa"
