@@ -34,3 +34,7 @@ python evaluate.py --submission my_submission/ --data sample/ --out results.json
 Your code runs in a separate process. A page that takes longer than 120 s, or any crash, marks the run as failed.
 
 The sample score is for your own feedback only. The official score uses hidden pages on our machine.
+
+```
+python starter_kit/evaluate.py \ --submission sherelle-kana/ --data sample/ 
+```
