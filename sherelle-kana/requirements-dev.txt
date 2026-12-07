@@ -1,5 +1,0 @@
-
-jiwer==4.0.0
-matplotlib==3.11.2
-pandas
-ultralytics
